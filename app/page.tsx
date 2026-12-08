@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
-type Profile={id:string;full_name:string;email:string;role:'admin'|'faculty'|'student';department_id:string|null;student_id:string|null;faculty_id:string|null};
+type Profile={id:string;full_name:string;email:string;role:'admin'|'faculty'|'student';department_id:string|null;student_id:string|null;faculty_id:string|null;is_active?:boolean};
 type Exam={id:string;title:string;instructions:string;duration_minutes:number;starts_at:string;ends_at:string;status:string;require_camera:boolean;snapshot_interval_seconds:number;course_id:string|null;total_marks:number};
 type Question={id:string;question_order:number;question_type:string;prompt:string;options:any[];marks:number};
 let client:SupabaseClient|null=null;
