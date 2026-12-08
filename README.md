@@ -32,3 +32,6 @@ npm run dev
 4. Webcam evidence is sensitive student data. Provide clear notice, limit access, and establish retention/deletion rules before production use.
 5. This is browser-based monitoring, not AI identity verification. It cannot guarantee that a student is not using another device or receiving outside help.
 6. Test authentication, RLS, exam assignment, camera upload, student isolation, autosave and submissions using separate admin, faculty and student accounts before a live examination.
+
+
+Initial Git-connected deployment configured. Changes pushed to `main` trigger Vercel builds.
